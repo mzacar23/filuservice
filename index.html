@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filu</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+        }
+        .loader {
+            text-align: center;
+            color: white;
+        }
+        .paw {
+            font-size: 48px;
+            animation: bounce 1s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        h2 { margin: 20px 0 10px; font-size: 24px; }
+        p { font-size: 14px; opacity: 0.9; }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div class="paw">🐾</div>
+        <h2>Filu</h2>
+        <p>Estamos preparando todo para empezar...</p>
+    </div>
+    <script>
+        // Redirigir a tu app después de 1 segundo
+        setTimeout(() => {
+            window.location.replace('https://veterinaria-app.fly.dev/usuarios/app/');
+        }, 1000);
+    </script>
+</body>
+</html>
